@@ -1,0 +1,87 @@
+{
+  "record_count": 1713,
+  "source_counts": {
+    "MedDialog": 603,
+    "HealthBench": 1110
+  },
+  "plots": [
+    {
+      "model_key": "general_bge_base_en_v1_5",
+      "model_name": "BAAI/bge-base-en-v1.5",
+      "field_name": "patient_question",
+      "pca_png": "embedding_models/visualizations/general_bge_base_en_v1_5/patient_question/pca.png",
+      "pca_csv": "embedding_models/visualizations/general_bge_base_en_v1_5/patient_question/pca.csv",
+      "pca_explained_variance_ratio": [
+        0.05646853148937225,
+        0.04038381576538086
+      ],
+      "umap_png": "embedding_models/visualizations/general_bge_base_en_v1_5/patient_question/umap.png",
+      "umap_csv": "embedding_models/visualizations/general_bge_base_en_v1_5/patient_question/umap.csv"
+    },
+    {
+      "model_key": "general_bge_base_en_v1_5",
+      "model_name": "BAAI/bge-base-en-v1.5",
+      "field_name": "conversation_summary",
+      "pca_png": "embedding_models/visualizations/general_bge_base_en_v1_5/conversation_summary/pca.png",
+      "pca_csv": "embedding_models/visualizations/general_bge_base_en_v1_5/conversation_summary/pca.csv",
+      "pca_explained_variance_ratio": [
+        0.06701376289129257,
+        0.046925049275159836
+      ],
+      "umap_png": "embedding_models/visualizations/general_bge_base_en_v1_5/conversation_summary/umap.png",
+      "umap_csv": "embedding_models/visualizations/general_bge_base_en_v1_5/conversation_summary/umap.csv"
+    },
+    {
+      "model_key": "general_bge_base_en_v1_5",
+      "model_name": "BAAI/bge-base-en-v1.5",
+      "field_name": "patient_question_plus_summary",
+      "pca_png": "embedding_models/visualizations/general_bge_base_en_v1_5/patient_question_plus_summary/pca.png",
+      "pca_csv": "embedding_models/visualizations/general_bge_base_en_v1_5/patient_question_plus_summary/pca.csv",
+      "pca_explained_variance_ratio": [
+        0.05928855016827583,
+        0.04043874517083168
+      ],
+      "umap_png": "embedding_models/visualizations/general_bge_base_en_v1_5/patient_question_plus_summary/umap.png",
+      "umap_csv": "embedding_models/visualizations/general_bge_base_en_v1_5/patient_question_plus_summary/umap.csv"
+    },
+    {
+      "model_key": "biomedical_biomedbert_base",
+      "model_name": "NeuML/biomedbert-base-embeddings",
+      "field_name": "patient_question",
+      "pca_png": "embedding_models/visualizations/biomedical_biomedbert_base/patient_question/pca.png",
+      "pca_csv": "embedding_models/visualizations/biomedical_biomedbert_base/patient_question/pca.csv",
+      "pca_explained_variance_ratio": [
+        0.1236894354224205,
+        0.07373286038637161
+      ],
+      "umap_png": "embedding_models/visualizations/biomedical_biomedbert_base/patient_question/umap.png",
+      "umap_csv": "embedding_models/visualizations/biomedical_biomedbert_base/patient_question/umap.csv"
+    },
+    {
+      "model_key": "biomedical_biomedbert_base",
+      "model_name": "NeuML/biomedbert-base-embeddings",
+      "field_name": "conversation_summary",
+      "pca_png": "embedding_models/visualizations/biomedical_biomedbert_base/conversation_summary/pca.png",
+      "pca_csv": "embedding_models/visualizations/biomedical_biomedbert_base/conversation_summary/pca.csv",
+      "pca_explained_variance_ratio": [
+        0.13281042873859406,
+        0.07997644692659378
+      ],
+      "umap_png": "embedding_models/visualizations/biomedical_biomedbert_base/conversation_summary/umap.png",
+      "umap_csv": "embedding_models/visualizations/biomedical_biomedbert_base/conversation_summary/umap.csv"
+    },
+    {
+      "model_key": "biomedical_biomedbert_base",
+      "model_name": "NeuML/biomedbert-base-embeddings",
+      "field_name": "patient_question_plus_summary",
+      "pca_png": "embedding_models/visualizations/biomedical_biomedbert_base/patient_question_plus_summary/pca.png",
+      "pca_csv": "embedding_models/visualizations/biomedical_biomedbert_base/patient_question_plus_summary/pca.csv",
+      "pca_explained_variance_ratio": [
+        0.13224606215953827,
+        0.07838369905948639
+      ],
+      "umap_png": "embedding_models/visualizations/biomedical_biomedbert_base/patient_question_plus_summary/umap.png",
+      "umap_csv": "embedding_models/visualizations/biomedical_biomedbert_base/patient_question_plus_summary/umap.csv"
+    }
+  ]
+}

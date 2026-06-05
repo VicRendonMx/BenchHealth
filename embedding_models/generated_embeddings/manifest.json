@@ -1,0 +1,77 @@
+{
+  "input_path": "case_level_data/final_embedding_dataset.jsonl",
+  "record_count": 1713,
+  "text_fields": [
+    "patient_question",
+    "conversation_summary",
+    "patient_question_plus_summary"
+  ],
+  "models": {
+    "general_bge_base_en_v1_5": {
+      "model_name": "BAAI/bge-base-en-v1.5",
+      "device": "mps",
+      "fields": {
+        "patient_question": {
+          "path": "embedding_models/generated_embeddings/general_bge_base_en_v1_5/patient_question.npy",
+          "shape": [
+            1713,
+            768
+          ],
+          "dtype": "float32",
+          "normalized": true
+        },
+        "conversation_summary": {
+          "path": "embedding_models/generated_embeddings/general_bge_base_en_v1_5/conversation_summary.npy",
+          "shape": [
+            1713,
+            768
+          ],
+          "dtype": "float32",
+          "normalized": true
+        },
+        "patient_question_plus_summary": {
+          "path": "embedding_models/generated_embeddings/general_bge_base_en_v1_5/patient_question_plus_summary.npy",
+          "shape": [
+            1713,
+            768
+          ],
+          "dtype": "float32",
+          "normalized": true
+        }
+      }
+    },
+    "biomedical_biomedbert_base": {
+      "model_name": "NeuML/biomedbert-base-embeddings",
+      "device": "mps",
+      "fields": {
+        "patient_question": {
+          "path": "embedding_models/generated_embeddings/biomedical_biomedbert_base/patient_question.npy",
+          "shape": [
+            1713,
+            768
+          ],
+          "dtype": "float32",
+          "normalized": true
+        },
+        "conversation_summary": {
+          "path": "embedding_models/generated_embeddings/biomedical_biomedbert_base/conversation_summary.npy",
+          "shape": [
+            1713,
+            768
+          ],
+          "dtype": "float32",
+          "normalized": true
+        },
+        "patient_question_plus_summary": {
+          "path": "embedding_models/generated_embeddings/biomedical_biomedbert_base/patient_question_plus_summary.npy",
+          "shape": [
+            1713,
+            768
+          ],
+          "dtype": "float32",
+          "normalized": true
+        }
+      }
+    }
+  }
+}

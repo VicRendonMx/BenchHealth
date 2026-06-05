@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+# GitHub rejects normal Git files over 100 MB. This raw HealthBench
+# meta-eval file remains available from the source URL in data/README.md.
+data/healthbench/2025-05-07-06-14-12_oss_meta_eval.jsonl
